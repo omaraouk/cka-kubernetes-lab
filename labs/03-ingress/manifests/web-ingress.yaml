@@ -1,0 +1,22 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: web-ingress
+  namespace: cka-ingress
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: web.lab.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: web-svc
+                port:
+                  number: 8080
+  tls:
+    - hosts:
+        - web.lab.example.com
+      secretName: web-tls
