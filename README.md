@@ -1,11 +1,11 @@
 # CKA Kubernetes Lab
 
-A hands-on Kubernetes learning project focused on Certified Kubernetes Administrator (CKA) preparation through practical exercises, repetition, and troubleshooting.
+A hands-on study repository for preparing for the Certified Kubernetes Administrator (CKA) exam. It organizes practical Kubernetes administration exercises, manifests, and troubleshooting notes around the official CNCF CKA curriculum. The lab statuses describe study progress and do not claim certification readiness or mastery.
 
 ## Objectives
 
 - Develop practical Kubernetes administration skills.
-- Improve kubectl command proficiency.
+- Improve `kubectl` command proficiency.
 - Build reusable declarative Kubernetes manifests.
 - Practice systematic troubleshooting.
 - Reinforce Kubernetes concepts through hands-on repetition.
@@ -19,19 +19,32 @@ A hands-on Kubernetes learning project focused on Certified Kubernetes Administr
 - macOS
 - Git and GitHub
 
-## Lab Roadmap
+## Official CKA Exam Domains and Weights
+
+| Domain | Weight |
+|---|---:|
+| Cluster Architecture, Installation & Configuration | 25% |
+| Workloads & Scheduling | 15% |
+| Services & Networking | 20% |
+| Storage | 10% |
+| Troubleshooting | 30% |
+| **Total** | **100%** |
+
+The curriculum tracker maps each official competency to an existing or planned lab: [view the curriculum tracker](docs/curriculum-tracker.md). Source: [CNCF CKA curriculum](https://github.com/cncf/curriculum/blob/main/cka/README.md).
+
+## Lab Index
 
 | Lab | Topic | Status |
 |---|---|---|
-| [001](labs/01-workloads/) | Deployment Lifecycle | Completed |
-| [002](labs/02-networking/) | Services and Networking | Core exercises completed |
-| 003 | HTTP Load Balancing with Ingress | Planned |
-| 004 | Scheduling | Planned |
-| 005 | Persistent Storage | Planned |
-| 006 | Configuration and Secrets | Planned |
-| 007 | RBAC and Security | Planned |
-| 008 | Cluster Administration | Planned |
-| 009 | Cluster Troubleshooting | Planned |
+| 001 | [Workloads — Deployment Lifecycle](labs/01-workloads/README.md) | Practised |
+| 002 | [Networking — Services and Networking](labs/02-networking/README.md) | Practised |
+| 003 | [Ingress — HTTP Load Balancing](labs/03-ingress/README.md) | Studying |
+| 004 | [Gateway API](docs/curriculum-tracker.md#lab-004-gateway-api) | Planned |
+| 005 | [Scheduling](docs/curriculum-tracker.md#lab-005-scheduling) | Planned |
+| 006 | [Persistent Storage](docs/curriculum-tracker.md#lab-006-persistent-storage) | Planned |
+| 007 | [Configuration](docs/curriculum-tracker.md#lab-007-configuration) | Planned |
+| 008 | [Cluster Administration](docs/curriculum-tracker.md#lab-008-cluster-administration) | Planned |
+| 009 | [Cluster Troubleshooting](docs/curriculum-tracker.md#lab-009-cluster-troubleshooting) | Planned |
 
 ## Learning Approach
 
@@ -46,6 +59,7 @@ Each lab follows a structured learning process:
 
 ## References
 
+- [CNCF CKA curriculum](https://github.com/cncf/curriculum/blob/main/cka/README.md)
 - [Kubernetes Documentation](https://kubernetes.io/docs/)
 - [Minikube Documentation](https://minikube.sigs.k8s.io/docs/)
 - [Certified Kubernetes Administrator](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/)
