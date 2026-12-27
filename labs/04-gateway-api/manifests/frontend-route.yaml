@@ -1,0 +1,20 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: frontend-route
+  namespace: cka-apps
+spec:
+  parentRefs:
+    - name: prod-web
+      namespace: cka-ingress
+      sectionName: http
+  hostnames:
+    - frontend.lab.example.com
+  rules:
+    - matches:
+        - path:
+            type: PathPrefix
+            value: /
+      backendRefs:
+        - name: frontend
+          port: 8000

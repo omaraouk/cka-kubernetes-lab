@@ -1,0 +1,37 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: apps-route
+  namespace: cka-ingress
+spec:
+  parentRefs:
+    - name: prod-web
+  hostnames:
+    - apps.lab.example.com
+  rules:
+    - matches:
+        - path:
+            type: PathPrefix
+            value: /web
+      filters:
+        - type: URLRewrite
+          urlRewrite:
+            path:
+              type: ReplaceFullPath
+              replaceFullPath: /
+      backendRefs:
+        - name: web-svc
+          port: 8080
+    - matches:
+        - path:
+            type: PathPrefix
+            value: /api
+      filters:
+        - type: URLRewrite
+          urlRewrite:
+            path:
+              type: ReplaceFullPath
+              replaceFullPath: /
+      backendRefs:
+        - name: api-svc
+          port: 9090

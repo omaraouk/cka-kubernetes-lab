@@ -40,7 +40,7 @@ The curriculum tracker maps each official competency to an existing or planned l
 | 001 | [Deployment Lifecycle](labs/01-workloads/README.md) | Practised |
 | 002 | [Services and Networking](labs/02-networking/README.md) | Practised |
 | 003 | [Ingress and TLS](labs/03-ingress/README.md) | Practised |
-| 004 | [Gateway API](docs/curriculum-tracker.md#lab-004-gateway-api) | Studying |
+| 004 | [Gateway API](labs/04-gateway-api/README.md) | Practised |
 | 005 | [Scheduling and Resource Management](docs/curriculum-tracker.md#lab-005-scheduling-and-resource-management) | Planned |
 | 006 | [Persistent Storage](docs/curriculum-tracker.md#lab-006-persistent-storage) | Planned |
 | 007 | [ConfigMaps and Secrets](docs/curriculum-tracker.md#lab-007-configmaps-and-secrets) | Planned |

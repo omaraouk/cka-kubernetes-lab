@@ -43,7 +43,7 @@ The [CNCF curriculum](https://github.com/cncf/curriculum/blob/main/cka/README.md
 | Services & Networking | Understand connectivity between Pods | [Lab 002 — Networking](../labs/02-networking/README.md) | Practised |
 | Services & Networking | Define and enforce Network Policies | [Lab 009 — Network Policies and CoreDNS](#lab-009-network-policies-and-coredns) | Planned |
 | Services & Networking | Use ClusterIP, NodePort, LoadBalancer service types and endpoints | [Lab 002 — Networking](../labs/02-networking/README.md) | Practised |
-| Services & Networking | Use the Gateway API to manage Ingress traffic | [Lab 004 — Gateway API](#lab-004-gateway-api) | Studying |
+| Services & Networking | Use the Gateway API to manage Ingress traffic | [Lab 004 — Gateway API](../labs/04-gateway-api/README.md) | Practised |
 | Services & Networking | Know how to use Ingress controllers and Ingress resources | [Lab 003 — Ingress](../labs/03-ingress/README.md) | Practised |
 | Services & Networking | Understand and use CoreDNS | [Lab 002 — DNS practice](../labs/02-networking/README.md); [Lab 009 — CoreDNS](#lab-009-network-policies-and-coredns) | Studying |
 
@@ -63,24 +63,24 @@ The [CNCF curriculum](https://github.com/cncf/curriculum/blob/main/cka/README.md
 | Troubleshooting | Troubleshoot cluster components | [Lab 014 — Cluster Troubleshooting](#lab-014-cluster-troubleshooting) | Planned |
 | Troubleshooting | Monitor cluster and application resource usage | [Lab 014 — Cluster Troubleshooting](#lab-014-cluster-troubleshooting) | Planned |
 | Troubleshooting | Manage and evaluate container output streams | [Lab 014 — Cluster Troubleshooting](#lab-014-cluster-troubleshooting) | Planned |
-| Troubleshooting | Troubleshoot services and networking | [Lab 002 — Networking](../labs/02-networking/README.md) | Practised |
+| Troubleshooting | Troubleshoot services and networking | [Lab 002 — Networking](../labs/02-networking/README.md); [Lab 004 — Gateway API](../labs/04-gateway-api/README.md) | Practised |
 
 ## Progress notes
 
 - Rolling updates and rollbacks are Practised. [Lab 001](../labs/01-workloads/README.md) documents the rolling update but ends during that exercise; a rollback walkthrough and its results remain to be documented. Ingress controllers and resources are Practised in [Lab 003](../labs/03-ingress/README.md).
-- Gateway API has been practised interactively, but its lab documentation has not yet been committed. It remains Studying until documented.
-- Helm and CRDs have been explored through Envoy Gateway installation; Kustomize and operators still require practice. Both combined competencies remain Studying.
+- Gateway API practice and troubleshooting are documented in [Lab 004](../labs/04-gateway-api/README.md).
+- Helm and CRDs have been explored through [Envoy Gateway installation in Lab 004](../labs/04-gateway-api/README.md#1-install-and-verify-prerequisites); Kustomize and operators still require practice. Both combined competencies remain Studying.
 - DNS and service discovery were explored in [Lab 002](../labs/02-networking/README.md); further CoreDNS practice is planned in Lab 009.
 
 ## Lab roadmap
 
 Troubleshoot in every applicable lab: inspect symptoms, identify a cause, repair it, and verify the result. Lab 014 adds focused cluster-level scenarios rather than postponing troubleshooting until then.
 
-Existing experience includes [Service selector mismatches, incorrect targetPort values, empty EndpointSlices, and CrashLoopBackOff](../labs/02-networking/README.md), plus [TLS certificate verification failures](../labs/03-ingress/README.md). Interactive Gateway API practice has also encountered incorrect HTTPRoute backend references, Gateway address assignment failures, and cross-namespace route attachment failures; capture their steps and outcomes in Lab 004 when documented.
+Existing experience includes [Service selector mismatches, incorrect targetPort values, empty EndpointSlices, and CrashLoopBackOff](../labs/02-networking/README.md), plus [TLS certificate verification failures](../labs/03-ingress/README.md). [Lab 004](../labs/04-gateway-api/README.md#troubleshooting-scenarios) documents incorrect HTTPRoute backend references, Gateway address assignment failures, and cross-namespace route attachment failures.
 
 ### Lab 004 Gateway API
 
-**Status:** Studying. Document Gateway and HTTPRoute traffic management, including backend references, address assignment, and cross-namespace route attachment troubleshooting.
+**Status:** Practised. [Lab 004](../labs/04-gateway-api/README.md) documents Gateway and HTTPRoute traffic management, backend references, address assignment, and cross-namespace route attachment troubleshooting.
 
 ### Lab 005 Scheduling and Resource Management
 
