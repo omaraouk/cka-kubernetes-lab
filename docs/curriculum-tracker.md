@@ -9,39 +9,43 @@ This tracker maps the competencies in the [official CNCF CKA curriculum](https:/
 | Practised | Hands-on practice is documented; this does not imply mastery. |
 | Reviewed | A review after practice is explicitly documented. |
 
+## Curriculum baseline
+
+The [CNCF curriculum](https://github.com/cncf/curriculum/blob/main/cka/README.md) is v1.37, reviewed December 27, 2026. Current Minikube Kubernetes version: v1.33.1. The local environment may differ from the exam environment; see the [environment strategy](../README.md#curriculum-baseline-and-environment).
+
 ## Cluster Architecture, Installation & Configuration (25%)
 
 | Domain | Competency | Lab | Study status |
 |---|---|---|---|
-| Cluster Architecture, Installation & Configuration | Manage role based access control (RBAC) | [Lab 008 — Cluster Administration](#lab-008-cluster-administration) | Planned |
-| Cluster Architecture, Installation & Configuration | Prepare underlying infrastructure for installing a Kubernetes cluster | [Lab 008 — Cluster Administration](#lab-008-cluster-administration) | Planned |
-| Cluster Architecture, Installation & Configuration | Create and manage Kubernetes clusters using kubeadm | [Lab 008 — Cluster Administration](#lab-008-cluster-administration) | Planned |
-| Cluster Architecture, Installation & Configuration | Manage the lifecycle of Kubernetes clusters | [Lab 008 — Cluster Administration](#lab-008-cluster-administration) | Planned |
-| Cluster Architecture, Installation & Configuration | Implement and configure a highly-available control plane | [Lab 008 — Cluster Administration](#lab-008-cluster-administration) | Planned |
-| Cluster Architecture, Installation & Configuration | Use Helm and Kustomize to install cluster components | [Lab 008 — Cluster Administration](#lab-008-cluster-administration) | Planned |
-| Cluster Architecture, Installation & Configuration | Understand extension interfaces (CNI, CSI, CRI, etc.) | [Lab 008 — Cluster Administration](#lab-008-cluster-administration) | Planned |
-| Cluster Architecture, Installation & Configuration | Understand CRDs, install and configure operators | [Lab 008 — Cluster Administration](#lab-008-cluster-administration) | Planned |
+| Cluster Architecture, Installation & Configuration | Manage role based access control (RBAC) | [Lab 008 — RBAC and Security](#lab-008-rbac-and-security) | Planned |
+| Cluster Architecture, Installation & Configuration | Prepare underlying infrastructure for installing a Kubernetes cluster | [Lab 012 — kubeadm](#lab-012-cluster-installation-with-kubeadm) | Planned |
+| Cluster Architecture, Installation & Configuration | Create and manage Kubernetes clusters using kubeadm | [Lab 012 — kubeadm](#lab-012-cluster-installation-with-kubeadm) | Planned |
+| Cluster Architecture, Installation & Configuration | Manage the lifecycle of Kubernetes clusters | [Lab 013 — Lifecycle and HA](#lab-013-cluster-lifecycle-and-high-availability) | Planned |
+| Cluster Architecture, Installation & Configuration | Implement and configure a highly-available control plane | [Lab 013 — Lifecycle and HA](#lab-013-cluster-lifecycle-and-high-availability) | Planned |
+| Cluster Architecture, Installation & Configuration | Use Helm and Kustomize to install cluster components | [Lab 011 — Cluster components](#lab-011-helm-kustomize-crds-and-operators) | Studying |
+| Cluster Architecture, Installation & Configuration | Understand extension interfaces (CNI, CSI, CRI, etc.) | [Lab 012 — CNI and CRI](#lab-012-cluster-installation-with-kubeadm); [Lab 006 — CSI](#lab-006-persistent-storage) | Planned |
+| Cluster Architecture, Installation & Configuration | Understand CRDs, install and configure operators | [Lab 011 — Cluster components](#lab-011-helm-kustomize-crds-and-operators) | Studying |
 
 ## Workloads & Scheduling (15%)
 
 | Domain | Competency | Lab | Study status |
 |---|---|---|---|
-| Workloads & Scheduling | Understand application deployments and how to perform rolling update and rollbacks | [Lab 001 — Workloads](../labs/01-workloads/README.md) | Studying |
-| Workloads & Scheduling | Use ConfigMaps and Secrets to configure applications | [Lab 007 — Configuration](#lab-007-configuration) | Planned |
-| Workloads & Scheduling | Configure workload autoscaling | [Lab 001 — Workloads](../labs/01-workloads/README.md) | Planned |
+| Workloads & Scheduling | Understand application deployments and how to perform rolling update and rollbacks | [Lab 001 — Workloads](../labs/01-workloads/README.md) | Practised |
+| Workloads & Scheduling | Use ConfigMaps and Secrets to configure applications | [Lab 007 — ConfigMaps and Secrets](#lab-007-configmaps-and-secrets) | Planned |
+| Workloads & Scheduling | Configure workload autoscaling | [Lab 010 — Workload Autoscaling](#lab-010-workload-autoscaling) | Planned |
 | Workloads & Scheduling | Understand the primitives used to create robust, self-healing, application deployments | [Lab 001 — Workloads](../labs/01-workloads/README.md) | Practised |
-| Workloads & Scheduling | Configure Pod admission and scheduling (limits, node affinity, etc.) | [Lab 005 — Scheduling](#lab-005-scheduling) | Planned |
+| Workloads & Scheduling | Configure Pod admission and scheduling (limits, node affinity, etc.) | [Lab 005 — Scheduling and Resource Management](#lab-005-scheduling-and-resource-management) | Planned |
 
 ## Services & Networking (20%)
 
 | Domain | Competency | Lab | Study status |
 |---|---|---|---|
 | Services & Networking | Understand connectivity between Pods | [Lab 002 — Networking](../labs/02-networking/README.md) | Practised |
-| Services & Networking | Define and enforce Network Policies | [Lab 002 — Networking](../labs/02-networking/README.md) | Planned |
+| Services & Networking | Define and enforce Network Policies | [Lab 009 — Network Policies and CoreDNS](#lab-009-network-policies-and-coredns) | Planned |
 | Services & Networking | Use ClusterIP, NodePort, LoadBalancer service types and endpoints | [Lab 002 — Networking](../labs/02-networking/README.md) | Practised |
-| Services & Networking | Use the Gateway API to manage Ingress traffic | [Lab 004 — Gateway API](#lab-004-gateway-api) | Planned |
-| Services & Networking | Know how to use Ingress controllers and Ingress resources | [Lab 003 — Ingress](../labs/03-ingress/README.md) | Studying |
-| Services & Networking | Understand and use CoreDNS | [Lab 002 — Networking](../labs/02-networking/README.md) | Studying |
+| Services & Networking | Use the Gateway API to manage Ingress traffic | [Lab 004 — Gateway API](#lab-004-gateway-api) | Studying |
+| Services & Networking | Know how to use Ingress controllers and Ingress resources | [Lab 003 — Ingress](../labs/03-ingress/README.md) | Practised |
+| Services & Networking | Understand and use CoreDNS | [Lab 002 — DNS practice](../labs/02-networking/README.md); [Lab 009 — CoreDNS](#lab-009-network-policies-and-coredns) | Studying |
 
 ## Storage (10%)
 
@@ -55,48 +59,69 @@ This tracker maps the competencies in the [official CNCF CKA curriculum](https:/
 
 | Domain | Competency | Lab | Study status |
 |---|---|---|---|
-| Troubleshooting | Troubleshoot clusters and nodes | [Lab 009 — Cluster Troubleshooting](#lab-009-cluster-troubleshooting) | Planned |
-| Troubleshooting | Troubleshoot cluster components | [Lab 009 — Cluster Troubleshooting](#lab-009-cluster-troubleshooting) | Planned |
-| Troubleshooting | Monitor cluster and application resource usage | [Lab 009 — Cluster Troubleshooting](#lab-009-cluster-troubleshooting) | Planned |
-| Troubleshooting | Manage and evaluate container output streams | [Lab 009 — Cluster Troubleshooting](#lab-009-cluster-troubleshooting) | Planned |
+| Troubleshooting | Troubleshoot clusters and nodes | [Lab 014 — Cluster Troubleshooting](#lab-014-cluster-troubleshooting) | Planned |
+| Troubleshooting | Troubleshoot cluster components | [Lab 014 — Cluster Troubleshooting](#lab-014-cluster-troubleshooting) | Planned |
+| Troubleshooting | Monitor cluster and application resource usage | [Lab 014 — Cluster Troubleshooting](#lab-014-cluster-troubleshooting) | Planned |
+| Troubleshooting | Manage and evaluate container output streams | [Lab 014 — Cluster Troubleshooting](#lab-014-cluster-troubleshooting) | Planned |
 | Troubleshooting | Troubleshoot services and networking | [Lab 002 — Networking](../labs/02-networking/README.md) | Practised |
 
-## Planned Lab Topics
+## Progress notes
 
-The existing planned topics remain represented in the tracker: scheduling, persistent storage, configuration and Secrets, RBAC and security, cluster administration, and cluster troubleshooting. They are mapped to the revised lab numbers below. No exercise results are implied by these plans.
+- Rolling updates and rollbacks are Practised. [Lab 001](../labs/01-workloads/README.md) documents the rolling update but ends during that exercise; a rollback walkthrough and its results remain to be documented. Ingress controllers and resources are Practised in [Lab 003](../labs/03-ingress/README.md).
+- Gateway API has been practised interactively, but its lab documentation has not yet been committed. It remains Studying until documented.
+- Helm and CRDs have been explored through Envoy Gateway installation; Kustomize and operators still require practice. Both combined competencies remain Studying.
+- DNS and service discovery were explored in [Lab 002](../labs/02-networking/README.md); further CoreDNS practice is planned in Lab 009.
+
+## Lab roadmap
+
+Troubleshoot in every applicable lab: inspect symptoms, identify a cause, repair it, and verify the result. Lab 014 adds focused cluster-level scenarios rather than postponing troubleshooting until then.
+
+Existing experience includes [Service selector mismatches, incorrect targetPort values, empty EndpointSlices, and CrashLoopBackOff](../labs/02-networking/README.md), plus [TLS certificate verification failures](../labs/03-ingress/README.md). Interactive Gateway API practice has also encountered incorrect HTTPRoute backend references, Gateway address assignment failures, and cross-namespace route attachment failures; capture their steps and outcomes in Lab 004 when documented.
 
 ### Lab 004 Gateway API
 
-**Status:** Planned
+**Status:** Studying. Document Gateway and HTTPRoute traffic management, including backend references, address assignment, and cross-namespace route attachment troubleshooting.
 
-Study Gateway API resources and traffic management, aligned with the curriculum competency for using Gateway API to manage Ingress traffic.
+### Lab 005 Scheduling and Resource Management
 
-### Lab 005 Scheduling
-
-**Status:** Planned
-
-Study Pod admission and scheduling, including resource limits and node affinity.
+**Status:** Planned. Practise Pod admission, resource requests and limits, node affinity, scheduling failures, and diagnosis.
 
 ### Lab 006 Persistent Storage
 
-**Status:** Planned
+**Status:** Planned. Practise StorageClasses, dynamic provisioning, volume types, access modes, reclaim policies, PVs and PVCs; explore the CSI interface and storage failures.
 
-Study StorageClasses, dynamic provisioning, volume types, access modes, reclaim policies, PersistentVolumes, and PersistentVolumeClaims.
+### Lab 007 ConfigMaps and Secrets
 
-### Lab 007 Configuration
+**Status:** Planned. Configure applications with ConfigMaps and Secrets and diagnose configuration errors.
 
-**Status:** Planned
+### Lab 008 RBAC and Security
 
-Study application configuration with ConfigMaps and Secrets. This retains the previously planned Configuration and Secrets topic.
+**Status:** Planned. Manage RBAC and investigate authorization failures.
 
-### Lab 008 Cluster Administration
+### Lab 009 Network Policies and CoreDNS
 
-**Status:** Planned
+**Status:** Planned. Define and enforce NetworkPolicies, investigate connectivity, and configure and troubleshoot CoreDNS.
 
-Study the official cluster architecture and administration competencies, including RBAC, infrastructure preparation, kubeadm, cluster lifecycle, high availability, Helm, Kustomize, extension interfaces, CRDs, and operators. This retains the previously planned RBAC and Security and Cluster Administration topics.
+### Lab 010 Workload Autoscaling
 
-### Lab 009 Cluster Troubleshooting
+**Status:** Planned. Configure workload autoscaling and diagnose metrics or scaling failures.
 
-**Status:** Planned
+### Lab 011 Helm Kustomize CRDs and Operators
 
-Study cluster and node troubleshooting, component health, resource monitoring, container output streams, and service/network troubleshooting.
+**Status:** Planned. Install cluster components with Helm and Kustomize; inspect CRDs and install and configure operators. Investigate installation and reconciliation failures. Earlier Helm and CRD exploration is noted above; the lab itself is planned.
+
+### Lab 012 Cluster Installation with kubeadm
+
+**Status:** Planned. Prepare infrastructure and create and manage a multi-node kubeadm cluster; explore CNI networking and CRI runtimes and diagnose installation failures.
+
+### Lab 013 Cluster Lifecycle and High Availability
+
+**Status:** Planned. Practise upgrades, node maintenance, cluster recovery, and highly available control-plane configuration and redundancy.
+
+### Lab 014 Cluster Troubleshooting
+
+**Status:** Planned. Diagnose clusters, nodes, and components; monitor cluster and application resource usage, evaluate container output streams, and troubleshoot services and networking.
+
+### Lab 015 Timed CKA Practice
+
+**Status:** Planned. Combine independent, timed administration and troubleshooting exercises across the curriculum, then review results and repeat weak areas.
